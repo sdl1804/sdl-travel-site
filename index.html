@@ -21,6 +21,8 @@ main{flex:1;display:flex;flex-direction:column;align-items:center;justify-conten
 .contacto{margin-top:40px;font-family:"Cinzel",Georgia,serif;font-size:13px;letter-spacing:.18em}
 .contacto a{color:var(--violeta);text-decoration:none;border-bottom:1px solid rgba(63,42,107,.25);padding-bottom:4px;transition:border-color .2s}
 .contacto a:hover{border-color:var(--violeta)}
+.aviso{margin-top:14px;min-height:16px;font-size:12px;letter-spacing:.14em;color:var(--oro);font-family:"Cinzel",Georgia,serif;opacity:0;transition:opacity .3s}
+.aviso.ver{opacity:1}
 footer{text-align:center;padding:24px;font-size:12px;letter-spacing:.12em;color:var(--gris);font-family:"Cinzel",Georgia,serif}
 </style>
 </head>
@@ -33,8 +35,14 @@ footer{text-align:center;padding:24px;font-size:12px;letter-spacing:.12em;color:
 <div class="linea"></div>
 <p class="lema">Private travel management</p>
 <p class="texto">Discreet, end-to-end planning for private travel.</p>
-<p class="contacto"><a href="mailto:sebastian@sdl.travel">sebastian@sdl.travel</a></p>
+<p class="contacto"><a id="mail" href="mailto:sebastian@sdl.travel">sebastian@sdl.travel</a></p>
+<p class="aviso" id="aviso" aria-live="polite"></p>
 </main>
 <footer>&copy; 2026 SDL Travel</footer>
+<script>
+(function(){var a=document.getElementById('mail'),v=document.getElementById('aviso');
+a.addEventListener('click',function(){var m='sebastian@sdl.travel';
+try{if(navigator.clipboard){navigator.clipboard.writeText(m).then(function(){v.textContent='Email copied';v.classList.add('ver');setTimeout(function(){v.classList.remove('ver')},2500)})}}catch(e){}});})();
+</script>
 </body>
 </html>
