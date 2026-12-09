@@ -17,12 +17,13 @@ main{flex:1;display:flex;flex-direction:column;align-items:center;justify-conten
 .logo{width:min(150px,38vw);height:auto;color:var(--violeta)}
 .linea{width:48px;height:1px;background:var(--oro);margin:40px auto 28px}
 .lema{font-family:"Cinzel",Georgia,serif;font-weight:600;font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--violeta)}
-.texto{max-width:420px;margin:22px auto 0;font-size:18px;line-height:1.6;color:var(--gris);font-style:italic}
+.texto{max-width:none;margin:22px auto 0;font-size:18px;white-space:nowrap;line-height:1.6;color:var(--gris);font-style:italic}
 .contacto{margin-top:40px;font-family:"Cinzel",Georgia,serif;font-size:13px;letter-spacing:.18em}
 .contacto a{color:var(--violeta);text-decoration:none;border-bottom:1px solid rgba(63,42,107,.25);padding-bottom:4px;transition:border-color .2s}
 .contacto a:hover{border-color:var(--violeta)}
 .aviso{margin-top:14px;min-height:16px;font-size:12px;letter-spacing:.14em;color:var(--oro);font-family:"Cinzel",Georgia,serif;opacity:0;transition:opacity .3s}
 .aviso.ver{opacity:1}
+@media (max-width:480px){.texto{font-size:min(18px,4.2vw)}}
 footer{text-align:center;padding:24px;font-size:12px;letter-spacing:.12em;color:var(--gris);font-family:"Cinzel",Georgia,serif}
 </style>
 </head>
